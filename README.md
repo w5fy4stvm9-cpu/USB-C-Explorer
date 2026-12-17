@@ -1,3 +1,5 @@
+> **Credit:** This is a copy of the [ReclaimerLabs](https://github.com/ReclaimerLabs) project's [USB-C-Explorer](https://github.com/ReclaimerLabs/USB-C-Explorer). All credit goes to the original authors. This copy is being developed further by Hamedo Dev (حميدو ديف). The original MIT license is kept unchanged.
+
 > **Credit:** This is a copy of the original work by **Reclaimer Labs** (GitHub: [ReclaimerLabs](https://github.com/ReclaimerLabs)), from [ReclaimerLabs/USB-C-Explorer](https://github.com/ReclaimerLabs/USB-C-Explorer). All credit for the original project goes to the authors. This copy is being developed further by Hamedo Dev (حميدو ديف). The original MIT license is kept unchanged.
 
 # Introduction
